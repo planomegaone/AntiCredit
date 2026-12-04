@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myandroidapp"
+    namespace = "com.example.anticredit"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.myandroidapp"
+        applicationId = "com.example.anticredit"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

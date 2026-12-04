@@ -1,8 +1,8 @@
-package com.example.myandroidapp
+package com.example.anticredit
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import com.example.myandroidapp.databinding.ActivityMainBinding
+import com.example.anticredit.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
 

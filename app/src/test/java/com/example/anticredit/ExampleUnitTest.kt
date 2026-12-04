@@ -1,4 +1,4 @@
-package com.example.myandroidapp
+package com.example.anticredit
 
 import org.junit.Assert.assertEquals
 import org.junit.Test

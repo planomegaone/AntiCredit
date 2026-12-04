@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">My Android App</string>
+    <string name="app_name">AntiCredit</string>
     <string name="welcome_message">Привет, Android! 👋</string>
     <string name="clicked_message">Кнопка нажата! 🎉</string>
     <string name="btn_click_me">Нажми меня</string>
